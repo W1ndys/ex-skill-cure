@@ -211,7 +211,7 @@ python3 ${CLAUDE_SKILL_DIR}/tools/photo_analyzer.py \
 
 ### Step 3：分析原材料
 
-将收集到的所有原材料和用户填写的基础信息汇总，按以下两条线分析：
+将收集到的所有原材料和用户填写的基础信息汇总，按以下三条线分析：
 
 **线路 A（Relationship Memory）**：
 
@@ -235,6 +235,7 @@ python3 ${CLAUDE_SKILL_DIR}/tools/photo_analyzer.py \
 
 参考 `${CLAUDE_SKILL_DIR}/prompts/memory_builder.md` 生成 Relationship Memory 内容。
 参考 `${CLAUDE_SKILL_DIR}/prompts/persona_builder.md` 生成 Persona 内容（5 层结构）。
+参考 `${CLAUDE_SKILL_DIR}/prompts/lessons_builder.md` 基于 Step 3 线路 C 的分析结果生成关系反思报告内容。
 
 向用户展示摘要（各 5-8 行），询问：
 
@@ -514,6 +515,7 @@ Options:
 Same flow as Chinese version above. Generates:
 * `exes/{slug}/memory.md` — Relationship Memory (Part A)
 * `exes/{slug}/persona.md` — Persona (Part B)
+* `exes/{slug}/lessons.md` — Relationship Lessons (Part C)
 * `exes/{slug}/SKILL.md` — Combined runnable Skill
 * `exes/{slug}/meta.json` — Metadata
 

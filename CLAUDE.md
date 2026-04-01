@@ -35,6 +35,7 @@ pip3 install -r requirements.txt  # 可选，仅 Pillow 用于照片 EXIF 读取
 - `/update-ex {slug}` — 进入演化模式（追加素材）
 - `/ex-rollback {slug} {version}` — 回滚到历史版本
 - `/delete-ex {slug}` — 删除已生成的技能
+- `/reflect {slug}` — 关系反思模式（对话式复盘经验教训）
 
 **单独运行 Python 工具：**
 ```bash
@@ -51,10 +52,10 @@ python3 tools/version_manager.py --action backup --slug <slug> --base-dir ./exes
 项目采用 6 层架构，层间单向依赖：
 
 1. **入口编排层**（`SKILL.md`）— 主控制器，定义触发条件、5 步创建流程、演化模式、管理命令和安全边界。Claude Code 直接解释执行此文件。
-2. **提示词模板层**（`prompts/`）— 7 个无状态 Markdown 文件，定义各阶段的 LLM 提示词模板，通过 `${CLAUDE_SKILL_DIR}/prompts/xxx.md` 引用。
+2. **提示词模板层**（`prompts/`）— 10 个无状态 Markdown 文件，定义各阶段的 LLM 提示词模板（包含 lessons_analyzer / lessons_builder / reflection_coach 等），通过 `${CLAUDE_SKILL_DIR}/prompts/xxx.md` 引用。
 3. **数据解析工具层**（`tools/wechat_parser.py`、`qq_parser.py`、`social_parser.py`、`photo_analyzer.py`）— 独立 Python CLI 工具，将原始素材解析为结构化数据，输出到 `/tmp/`。
 4. **文件管理工具层**（`tools/skill_writer.py`、`version_manager.py`）— 管理 `exes/{slug}/` 下的生成文件，包括目录初始化、文件合并、版本备份和回滚。
-5. **生成产物层**（`exes/{slug}/`）— 运行时输出：`SKILL.md`、`memory.md`、`persona.md`、`meta.json`、`versions/`、`memories/`。
+5. **生成产物层**（`exes/{slug}/`）— 运行时输出：`SKILL.md`、`memory.md`、`persona.md`、`lessons.md`、`meta.json`、`versions/`、`memories/`。
 6. **文档层**（`docs/`、`README.md`）— 产品规格和文档，无运行时作用。
 
 ## 核心设计模式
