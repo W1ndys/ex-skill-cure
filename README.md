@@ -1,10 +1,11 @@
 # ex-cure-skill
 
-回忆的意义不只在于回忆，更重要的是从中吸取经验教训反思过去，成为更好的自己，把前任蒸馏成 AI Skill，从中找到真实的自己，痛苦+1，经验+n。本项目基于 therealXiaomanChu/ex-skill 开发
+回忆的意义不只在于回忆，更重要的是从中复盘经验教训，成为更好的自己。
+把前任蒸馏成 AI Skill，从中找到真实的自己，痛苦+1，经验+n。本项目基于 therealXiaomanChu/ex-skill 开发
 
 > 本项目基于 [therealXiaomanChu/ex-skill](http://github.com/therealXiaomanChu/ex-skill) 开发，在原有的基础上增加了关系反思功能，帮助用户从这段关系中学到东西，成为更好的自己。
 
-**回忆的意义不只在于回忆，更重要的是从中吸取经验教训反思过去，成为更好的自己**
+**回忆的意义不只在于回忆，更重要的是从中复盘经验教训，成为更好的自己。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
