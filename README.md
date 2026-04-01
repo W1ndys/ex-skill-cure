@@ -1,4 +1,4 @@
-# ex-skill-cure
+# ex-cure-skill
 
 回忆的意义不只在于回忆，更重要的是从中吸取经验教训反思过去，成为更好的自己，把前任蒸馏成 AI Skill，从中找到真实的自己，痛苦+1，经验+n。本项目基于 therealXiaomanChu/ex-skill 开发
 
@@ -30,10 +30,10 @@
 ```bash
 # 安装到当前项目（在 git 仓库根目录执行）
 mkdir -p .claude/skills
-git clone https://github.com/W1ndys/ex-skill-cure .claude/skills/create-ex
+git clone https://github.com/W1ndys/ex-cure-skill .claude/skills/create-ex
 
 # 或安装到全局（所有项目都能用）
-git clone https://github.com/W1ndys/ex-skill-cure ~/.claude/skills/create-ex
+git clone https://github.com/W1ndys/ex-cure-skill ~/.claude/skills/create-ex
 ```
 
 ### 依赖（可选）
